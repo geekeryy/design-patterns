@@ -1,6 +1,7 @@
 package main
 
 import (
+	"design-patterns/behavioral"
 	"design-patterns/creational"
 	"design-patterns/structural"
 )
@@ -18,4 +19,5 @@ func main() {
 	structural.Facade()
 	structural.Flyweight()
 	structural.Proxy()
+	behavioral.ChainOfResponsibility()
 }
