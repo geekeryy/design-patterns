@@ -20,4 +20,5 @@ func main() {
 	structural.Flyweight()
 	structural.Proxy()
 	behavioral.ChainOfResponsibility()
+	behavioral.CommandStart()
 }
